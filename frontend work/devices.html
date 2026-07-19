@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OMEGA LITE - Asset Fleet</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        
+        <!-- Sidebar Controller Panel (ALL LINKS FIXED) -->
+        <aside class="sidebar">
+            <div class="logo">OME<span>GA</span></div>
+            <ul class="nav-links">
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="devices.html" class="active">Devices Panel</a></li>
+                <li><a href="vulnerabilities.html">Vulnerabilities</a></li>
+                <li><a href="prediction.html">Risk Predictions</a></li>
+                <li><a href="reports.html">Reports Portal</a></li>
+            </ul>
+            <div class="sidebar-footer">
+                <button id="logoutBtn" class="btn-cyber">SECURE LOGOUT</button>
+            </div>
+        </aside>
+
+        <!-- Main Workspace Area -->
+        <main class="main-window">
+            <div class="page-header">
+                <h2>Network Hardware Inventory</h2>
+                <p style="color: var(--text-secondary);">Granular status oversight and algorithmic core scores across active nodes.</p>
+            </div>
+
+            <!-- Operational Utilities Action Bar -->
+            <div class="action-bar">
+                <input type="text" id="tableSearch" class="search-input" placeholder="Search by node name or OS...">
+                <!-- Added ID "registerNodeBtn" so Javascript can make it clickable -->
+                <button id="registerNodeBtn" class="btn-cyber" style="width: auto; padding: 0.6rem 1.2rem;">+ Register System Node</button>
+            </div>
+
+            <!-- Node Datatable Grid -->
+            <div class="table-container">
+                <table class="cyber-table">
+                    <thead>
+                        <tr>
+                            <th>Device Node</th>
+                            <th>Operating System</th>
+                            <th>Vulnerabilities Count</th>
+                            <th>Threat Score</th>
+                            <th>Risk Status</th>
+                            <th>Deep Diagnostics</th>
+                        </tr>
+                    </thead>
+                    <tbody id="devicesTableBody">
+                        <!-- Rows will be injected dynamically via JavaScript engine -->
+                    </tbody>
+                </table>
+            </div>
+        </main>
+
+    </div>
+
+    <!-- JavaScript Execution Scripts -->
+    <script src="js/devices.js"></script>
+</body>
+</html>

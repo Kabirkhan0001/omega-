@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OMEGA LITE - Audit Reports</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        
+        <!-- Sidebar Navigation (ALL LINKS FIXED) -->
+        <aside class="sidebar">
+            <div class="logo">OME<span>GA</span></div>
+            <ul class="nav-links">
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="devices.html">Devices Panel</a></li>
+                <li><a href="vulnerabilities.html">Vulnerabilities</a></li>
+                <li><a href="prediction.html">Risk Predictions</a></li>
+                <li><a href="reports.html" class="active">Reports Portal</a></li>
+            </ul>
+            <div class="sidebar-footer">
+                <button id="logoutBtn" class="btn-cyber">SECURE LOGOUT</button>
+            </div>
+        </aside>
+
+        <!-- Main Workspace Area -->
+        <main class="main-window">
+            <div class="page-header">
+                <h2>Security Audit Export</h2>
+                <p style="color: var(--text-secondary);">Generate compliance and vulnerability summary documents.</p>
+            </div>
+
+            <!-- Report Controls -->
+            <div class="report-controls">
+                <div>
+                    <label style="display:block; margin-bottom:0.5rem; color:var(--text-secondary); font-size:0.9rem;">Start Date</label>
+                    <input type="date" id="startDate">
+                </div>
+                <div>
+                    <label style="display:block; margin-bottom:0.5rem; color:var(--text-secondary); font-size:0.9rem;">End Date</label>
+                    <input type="date" id="endDate">
+                </div>
+                
+                <!-- Added ID for JavaScript connection -->
+                <button id="downloadPdfBtn" class="btn-cyber" style="margin-left: auto; width: auto; padding: 0.8rem 2rem;">DOWNLOAD PDF REPORT</button>
+            </div>
+
+            <!-- Report Document Preview -->
+            <div class="report-preview" id="reportPreviewArea">
+                <div class="doc-header">
+                    <h1>OMEGA LITE SECURITY AUDIT</h1>
+                    <p style="color: var(--text-secondary); font-size: 1.1rem; margin-top: 0.5rem;">Confidential System Risk Assessment</p>
+                    <p style="margin-top: 0.5rem; font-weight: bold; color: var(--color-accent);">Date Generated: <span id="currentDateDisplay">--</span></p>
+                </div>
+
+                <div class="doc-content">
+                    <h3>1. Executive Summary</h3>
+                    <p>This automated report provides an overview of the organization's cybersecurity posture, identifying critical vulnerabilities and AI-driven risk scores across all registered nodes.</p>
+
+                    <h3>2. Threat Matrix Highlights</h3>
+                    <table class="cyber-table" style="margin-top: 1rem;">
+                        <thead>
+                            <tr>
+                                <th>Severity</th>
+                                <th>Affected Nodes</th>
+                                <th>Recommended Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td style="color: var(--color-high); font-weight: bold;">High Risk</td>
+                                <td>3 Systems</td>
+                                <td>Immediate Patching Required</td>
+                            </tr>
+                            <tr>
+                                <td style="color: var(--color-medium); font-weight: bold;">Medium Risk</td>
+                                <td>7 Systems</td>
+                                <td>Schedule Updates within 7 Days</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </main>
+
+    </div>
+
+    <!-- JavaScript Execution Scripts -->
+    <script src="js/reports.js"></script>
+</body>
+</html>

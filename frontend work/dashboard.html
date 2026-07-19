@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OMEGA LITE - Security Dashboard</title>
+    
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Chart.js Engine integration via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div class="dashboard-container">
+        
+        <!-- Navigation Control Panel (ALL LINKS FIXED HERE) -->
+        <aside class="sidebar">
+            <div class="logo">OME<span>GA</span></div>
+            <ul class="nav-links">
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="devices.html">Devices Panel</a></li>
+                <li><a href="vulnerabilities.html">Vulnerabilities</a></li>
+                <li><a href="prediction.html">Risk Predictions</a></li>
+                <li><a href="reports.html">Reports Portal</a></li>
+            </ul>
+            <div class="sidebar-footer">
+                <button id="logoutBtn" class="btn-cyber">SECURE LOGOUT</button>
+            </div>
+        </aside>
+
+        <!-- Dynamic Content Window -->
+        <main class="main-window">
+            <div class="page-header">
+                <h2>Cyber Risk Diagnostics Overview</h2>
+                <p style="color: var(--text-secondary);">Real-time algorithmic system vulnerability parsing.</p>
+            </div>
+
+            <!-- Risk Aggregator Counters -->
+            <div class="metrics-row">
+                <div class="metric-card">
+                    <h4>Total Assets Monitored</h4>
+                    <div class="value" id="stat-total">20</div>
+                </div>
+                <div class="metric-card high">
+                    <h4>High Risk Outliers</h4>
+                    <div class="value" id="stat-high">3</div>
+                </div>
+                <div class="metric-card medium">
+                    <h4>Medium Threats</h4>
+                    <div class="value" id="stat-medium">7</div>
+                </div>
+                <div class="metric-card safe">
+                    <h4>Verified Clean Systems</h4>
+                    <div class="value" id="stat-safe">10</div>
+                </div>
+            </div>
+
+            <!-- Analytics Graphic Panel -->
+            <div class="charts-row">
+                <div class="chart-card">
+                    <h3>Risk Categorization</h3>
+                    <div style="position: relative; height: 220px; width: 100%;">
+                        <canvas id="riskPieChart"></canvas>
+                    </div>
+                </div>
+                <div class="chart-card">
+                    <h3>Vulnerability Metric by Server Nodes</h3>
+                    <div style="position: relative; height: 220px; width: 100%;">
+                        <canvas id="riskBarChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+    </div>
+
+    <!-- JavaScript Execution Scripts -->
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

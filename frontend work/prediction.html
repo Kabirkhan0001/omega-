@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OMEGA LITE - AI Risk Engine</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div class="dashboard-container">
+        
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo">OME<span>GA</span></div>
+            <ul class="nav-links">
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="devices.html">Devices Panel</a></li>
+                <li><a href="vulnerabilities.html">Vulnerabilities</a></li>
+                <li><a href="prediction.html" class="active">Risk Predictions</a></li>
+                <li><a href="reports.html">Reports Portal</a></li>
+            </ul>
+            <div class="sidebar-footer">
+                <button id="logoutBtn" class="btn-cyber">SECURE LOGOUT</button>
+            </div>
+        </aside>
+
+        <!-- Main Workspace Area -->
+        <main class="main-window">
+            <div class="page-header">
+                <h2>AI Risk Prediction Engine</h2>
+                <p style="color: var(--text-secondary);">Simulate threat levels and generate AI-driven mitigation steps.</p>
+            </div>
+
+            <div class="prediction-grid">
+                
+                <!-- Left Column -->
+                <div class="prediction-card">
+                    <h3>Select Target Node</h3>
+                    <select class="device-selector" id="targetDevice">
+                        <option value="finance-pc">Finance PC (Windows 11) - 15 Failed Logins</option>
+                        <option value="server-b">Server B (Database Core) - Clean</option>
+                    </select>
+
+                    <div class="gauge-container">
+                        <canvas id="riskGaugeChart"></canvas>
+                        <div class="gauge-text-overlay">
+                            <div class="gauge-score" id="scoreDisplay">91</div>
+                            <div class="gauge-label" id="scoreLabel" style="color: var(--color-high); font-weight: 600;">HIGH RISK</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Recommendations -->
+                <div class="prediction-card">
+                    <h3>AI Security Recommendations</h3>
+                    <ul class="recommendations-list" id="recList">
+                        
+                        <li class="rec-item urgent" id="patchWin">
+                            <div class="rec-text">
+                                <h4>Critical: Update Windows OS</h4>
+                                <p>System is missing critical security patches.</p>
+                            </div>
+                            <button class="btn-patch" id="applyPatchBtn">Apply Patch Simulation</button>
+                        </li>
+
+                        <li class="rec-item urgent" id="patchPass">
+                            <div class="rec-text">
+                                <h4>Critical: Weak Password Detected</h4>
+                                <p>15 failed login attempts recorded. Enforce complex password.</p>
+                            </div>
+                            <button class="btn-patch" id="resetPassBtn" style="color: var(--color-accent); border-color: var(--color-accent);">Reset Password</button>
+                        </li>
+
+                        <li class="rec-item">
+                            <div class="rec-text">
+                                <h4>Recommended: Enable MFA</h4>
+                                <p>Multi-Factor Authentication is currently disabled.</p>
+                            </div>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+        </main>
+
+    </div>
+
+    <!-- JavaScript Engine -->
+    <script src="js/prediction.js"></script>
+</body>
+</html>

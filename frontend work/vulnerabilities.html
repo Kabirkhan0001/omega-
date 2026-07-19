@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OMEGA LITE - Vulnerability Scanner</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        
+        <!-- Sidebar Navigation (ALL LINKS FIXED) -->
+        <aside class="sidebar">
+            <div class="logo">OME<span>GA</span></div>
+            <ul class="nav-links">
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="devices.html">Devices Panel</a></li>
+                <li><a href="vulnerabilities.html" class="active">Vulnerabilities</a></li>
+                <li><a href="prediction.html">Risk Predictions</a></li>
+                <li><a href="reports.html">Reports Portal</a></li>
+            </ul>
+            <div class="sidebar-footer">
+                <button id="logoutBtn" class="btn-cyber">SECURE LOGOUT</button>
+            </div>
+        </aside>
+
+        <!-- Main Workspace Area -->
+        <main class="main-window">
+            <div class="page-header">
+                <h2>Detected Vulnerabilities (CVEs)</h2>
+                <p style="color: var(--text-secondary);">Comprehensive list of system weaknesses and patch requirements.</p>
+            </div>
+
+            <!-- Filter Controls -->
+            <div class="action-bar" style="justify-content: flex-start; gap: 1rem;">
+                <!-- Added IDs 'filterCriticalBtn' and 'filterAllBtn' for Javascript logic -->
+                <button id="filterCriticalBtn" class="btn-cyber" style="background-color: var(--color-high); width: auto; padding: 0.5rem 1.5rem; color: #fff; border-color: var(--color-high);">CRITICAL ONLY</button>
+                <button id="filterAllBtn" class="btn-cyber" style="background-color: #374151; width: auto; padding: 0.5rem 1.5rem; border-color: #374151; color: #fff;">SHOW ALL</button>
+                
+                <input type="text" id="vulnSearch" class="search-input" style="margin-left: auto;" placeholder="Search CVE or Description...">
+            </div>
+
+            <!-- Vulnerabilities Data Table -->
+            <div class="table-container">
+                <table class="cyber-table">
+                    <thead>
+                        <tr>
+                            <th>Vulnerability ID</th>
+                            <th>Description</th>
+                            <th>Severity</th>
+                            <th>Affected Asset</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="vulnTableBody">
+                        <!-- JS will inject rows here -->
+                    </tbody>
+                </table>
+            </div>
+        </main>
+
+    </div>
+
+    <!-- JavaScript Execution Scripts -->
+    <script src="js/vulnerabilities.js"></script>
+</body>
+</html>
